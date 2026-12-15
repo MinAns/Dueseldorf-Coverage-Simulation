@@ -25,6 +25,10 @@
 
 - Cell towers: `262.csv` – **source: [https://opencellid.org/]**
 - District boundaries: `Stadtbezirke.geojson` – **source: [opendata.duesseldorf.de]**
+- ## Attribution
+Cell tower data: © OpenCelliD (https://opencellid.org/), licensed under
+CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+The raw data and derived data files are not included in this repository.
 
 Please check the licence of each data set before use and credit the source.
 
